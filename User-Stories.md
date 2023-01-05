@@ -45,9 +45,10 @@
 <summary>Create a Connection</summary>
 
 * As a logged-in user, I would like to be able to request to follow/connect with another registered user.
-  * When I am on another user's `/:userId/profile` page:
-    * I can press a button to request to connect with that user.
+  * When I am on another user's `/users/:userId` page:
+    * I can press a button to request to connect with that user if I am not already following or connected with them.
        * So that I can see their private Posts and have the ability to chat with them.
+       * If that user follows me back, we will be 'connected' and I will be able to see their private posts, otherwise I will simply be following them.
 </details>
 
 <details>
@@ -57,6 +58,8 @@
   * When I am on my `/mynetwork` page:
     * I can view an organized list of all of my connections.
        * So that I can see who I am connected with, and easily have access to their posts and our direct messages.
+       * A connection is a user who I follow and who also follows me back.
+    * I can also view an organized list of user who follow me, as well as those that I follow.
 </details>
 
 <details>
@@ -64,7 +67,7 @@
 
 * As a logged-in user, I would like to be able to remove a previously connected user from my network.
   * When I am on my `/mynetwork` page:
-    * I can press a button to remove a connection.
+    * I can press a button next to a displayed user to remove that connection/follow.
        * So that if needed, I can remove another users access to my private Posts/feed.
 </details>
 
